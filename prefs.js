@@ -8,7 +8,7 @@ import {ExtensionPreferences} from 'resource:///org/gnome/Shell/Extensions/js/ex
 const EGO_STORE_URL = 'https://extensions.gnome.org/extension/11611/samsung-galaxy-buds-quick-settings-switcher/';
 const GITHUB_REPO_URL = 'https://github.com/pulkitmundra/galaxy-buds-ubuntu';
 const GITHUB_ISSUES_URL = 'https://github.com/pulkitmundra/galaxy-buds-ubuntu/issues';
-const PORTFOLIO_URL = 'https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher';
+const PORTFOLIO_URL = 'https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher';
 
 function unpackProp(props, key, fallback) {
     return props[key] ? props[key].deep_unpack() : fallback;

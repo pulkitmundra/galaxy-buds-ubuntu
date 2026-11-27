@@ -23,10 +23,10 @@ $ buds-settings
 <p align="center">
   <a href="https://github.com/pulkitmundra/galaxy-buds-ubuntu/stargazers"><img src="https://img.shields.io/github/stars/pulkitmundra/galaxy-buds-ubuntu?style=social" alt="GitHub Stars" /></a>&nbsp;
   <a href="https://extensions.gnome.org/extension/11611/samsung-galaxy-buds-quick-settings-switcher/"><img src="https://img.shields.io/badge/GNOME_Extensions-v1.2.2_(Approved)-4A86CF?style=flat&logo=gnome&logoColor=white" alt="GNOME Extensions Store" /></a>&nbsp;
-  <a href="https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher"><img src="https://img.shields.io/badge/Case_Study-Interactive_GNOME_Demo-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study and Interactive GNOME Demo" /></a>&nbsp;
+  <a href="https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher"><img src="https://img.shields.io/badge/Case_Study-Interactive_GNOME_Demo-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study and Interactive GNOME Demo" /></a>&nbsp;
   <a href="https://github.com/pulkitmundra/galaxy-buds-ubuntu/releases"><img src="https://img.shields.io/github/v/release/pulkitmundra/galaxy-buds-ubuntu?color=38bdf8&label=Release" alt="Latest Release" /></a>&nbsp;
   <a href="https://github.com/pulkitmundra"><img src="https://img.shields.io/badge/Author-%40pulkitmundra-181717?style=flat&logo=github" alt="Author" /></a>&nbsp;
-  <a href="https://pulkit-mundra-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-pulkit--mundra-2563EB?style=flat&logo=vercel" alt="Portfolio" /></a>&nbsp;
+  <a href="https://pulkitmundra.com"><img src="https://img.shields.io/badge/Portfolio-pulkitmundra.com-2563EB?style=flat&logo=vercel" alt="Portfolio" /></a>&nbsp;
   <a href="https://buymeacoffee.com/pulkitmundra"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>&nbsp;
   <a href="https://github.com/sponsors/pulkitmundra"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?style=flat&logo=github-sponsors&logoColor=white" alt="GitHub Sponsors" /></a>
 </p>
@@ -126,7 +126,7 @@ sequenceDiagram
     Phone->>Buds: Connect Bluetooth Audio Device (with 2s retry)
 ```
 
-> **Interactive GNOME Quick Settings Demo & Case Study:** Test the interactive Ubuntu <-> Android audio handoff & `A2DP`/`HFP` profile simulator in the [**Portfolio Case Study ->**](https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher)
+> **Interactive GNOME Quick Settings Demo & Case Study:** Test the interactive Ubuntu <-> Android audio handoff & `A2DP`/`HFP` profile simulator in the [**Portfolio Case Study ->**](https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher)
 
 ---
 
@@ -316,16 +316,16 @@ Once installed (from `extensions.gnome.org` or via `./install.sh`), the GNOME Qu
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **[Crunchyroll Desktop for Linux](https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop)** | Unofficial Linux Desktop & HTPC client for Crunchyroll with Widevine DRM, Custom Lists, Auto-Skip HUD, In-Player Quality Selector, Sleep Timer & Auto-PiP Mini-Player | [GitHub](https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop) \| [Snap Store](https://snapcraft.io/crunchyroll-ubuntu-desktop) \| [Case Study](https://pulkit-mundra-portfolio.vercel.app/projects/crunchyroll-ubuntu-desktop) |
-| **[NVR Command Center](https://github.com/pulkitmundra/nvr-command-center)** | Ultra-low-latency GPU RTSP IP Camera, CCTV, NVR/DVR/XVR & Cloud P2P Surveillance Viewer for Linux/Ubuntu in Native Rust (Dahua SmartPSS/DMSS, CP Plus KVMS/gCMOB, Hikvision iVMS-4200, Amcrest, ONVIF) | [GitHub](https://github.com/pulkitmundra/nvr-command-center) \| [Snap Store](https://snapcraft.io/nvr-command-center) \| [Case Study](https://pulkit-mundra-portfolio.vercel.app/projects/nvr-command-center) |
-| **[Developer Portfolio & Engineering Blog](https://pulkit-mundra-portfolio.vercel.app)** | Interactive architecture case studies, GNOME/Ubuntu systems engineering deep dives, and open-source Linux desktop apps | [Portfolio & Blog](https://pulkit-mundra-portfolio.vercel.app) \| [Galaxy Buds Case Study](https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher) |
+| **[Crunchyroll Desktop for Linux](https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop)** | Unofficial Linux Desktop & HTPC client for Crunchyroll with Widevine DRM, Custom Lists, Auto-Skip HUD, In-Player Quality Selector, Sleep Timer & Auto-PiP Mini-Player | [GitHub](https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop) \| [Snap Store](https://snapcraft.io/crunchyroll-ubuntu-desktop) \| [Case Study](https://pulkitmundra.com/projects/crunchyroll-ubuntu-desktop) |
+| **[NVR Command Center](https://github.com/pulkitmundra/nvr-command-center)** | Ultra-low-latency GPU RTSP IP Camera, CCTV, NVR/DVR/XVR & Cloud P2P Surveillance Viewer for Linux/Ubuntu in Native Rust (Dahua SmartPSS/DMSS, CP Plus KVMS/gCMOB, Hikvision iVMS-4200, Amcrest, ONVIF) | [GitHub](https://github.com/pulkitmundra/nvr-command-center) \| [Snap Store](https://snapcraft.io/nvr-command-center) \| [Case Study](https://pulkitmundra.com/projects/nvr-command-center) |
+| **[Developer Portfolio & Engineering Blog](https://pulkitmundra.com)** | Interactive architecture case studies, GNOME/Ubuntu systems engineering deep dives, and open-source Linux desktop apps | [Portfolio & Blog](https://pulkitmundra.com) \| [Galaxy Buds Case Study](https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher) |
 
 ---
 
 <a id="author"></a>
 ## 👨🏻‍💻 Author, Support & Contact
 
-Built and maintained by **Pulkit Mundra** ([Portfolio](https://pulkit-mundra-portfolio.vercel.app) · [Interactive Case Study](https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher) · [Engineering Deep Dives](https://pulkit-mundra-portfolio.vercel.app/engineering)). Issues, feature requests, and pull requests are welcome!
+Built and maintained by **Pulkit Mundra** ([Portfolio](https://pulkitmundra.com) · [Interactive Case Study](https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher) · [Engineering Deep Dives](https://pulkitmundra.com/engineering)). Issues, feature requests, and pull requests are welcome!
 
 If this tool saved you from Bluetooth pairing headaches on Ubuntu, consider buying me a coffee or sponsoring the project:
 
@@ -336,10 +336,10 @@ If this tool saved you from Bluetooth pairing headaches on Ubuntu, consider buyi
   <a href="https://github.com/sponsors/pulkitmundra">
     <img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" />
   </a>
-  <a href="https://pulkit-mundra-portfolio.vercel.app/projects/galaxy-buds-ubuntu-switcher">
+  <a href="https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher">
     <img src="https://img.shields.io/badge/Case_Study-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Case Study" />
   </a>
-  <a href="https://pulkit-mundra-portfolio.vercel.app">
+  <a href="https://pulkitmundra.com">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/pulkitmundra">
