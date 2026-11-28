@@ -8,13 +8,13 @@ $ buds-settings
 
 <p align="center">
   <a href="https://github.com/pulkitmundra/galaxy-buds-ubuntu">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Universal+Samsung+Galaxy+Buds+Switcher+for+Ubuntu+24.04%2B+(Buds3+Pro%2C+Buds2+Pro%2C+FE%2C+etc.);Native+GNOME+45-48+Quick+Settings+Pill+%2B+Live+Battery+%25+%26+A2DP%2FHFP+Audio+Toggle;Fixes+BlueZ+LE+Audio+vs.+Classic+BR%2FEDR+Contention+(A2DP%2FAVRCP%2FHFP);Built-In+GTK4+%2F+Libadwaita+Settings+%26+Android+MacroDroid+Webhook+Setup+Guide" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Universal+Samsung+Galaxy+Buds+Switcher+for+Ubuntu+24.04%2B+(Buds3+Pro%2C+Buds2+Pro%2C+FE%2C+etc.);Native+GNOME+45-50+Quick+Settings+Pill+%2B+Live+Battery+%25+%26+A2DP%2FHFP+Audio+Toggle;Fixes+BlueZ+LE+Audio+vs.+Classic+BR%2FEDR+Contention+(A2DP%2FAVRCP%2FHFP);Built-In+GTK4+%2F+Libadwaita+Settings+%26+Android+MacroDroid+Webhook+Setup+Guide" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Ubuntu-24.04%2B%20LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu 24.04+" />
-  <img src="https://img.shields.io/badge/GNOME%20Shell-45%20%7C%2046%20%7C%2047%20%7C%2048-4A86CF?style=for-the-badge&logo=gnome&logoColor=white" alt="GNOME Shell 45-48" />
+  <img src="https://img.shields.io/badge/GNOME%20Shell-45%20%7C%2046%20%7C%2047%20%7C%2048%20%7C%2049%20%7C%2050-4A86CF?style=for-the-badge&logo=gnome&logoColor=white" alt="GNOME Shell 45-50" />
   <img src="https://img.shields.io/badge/Models-Buds3%20Pro%20%7C%20Buds2%20Pro%20%7C%20Buds%20FE%20%7C%20All%20Galaxy%20Buds-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="All Samsung Galaxy Buds" />
   <img src="https://img.shields.io/badge/Audio-BlueZ%20D--Bus%20%2B%20PipeWire-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white" alt="BlueZ PipeWire" />
   <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" />
@@ -22,9 +22,10 @@ $ buds-settings
 
 <p align="center">
   <a href="https://github.com/pulkitmundra/galaxy-buds-ubuntu/stargazers"><img src="https://img.shields.io/github/stars/pulkitmundra/galaxy-buds-ubuntu?style=social" alt="GitHub Stars" /></a>&nbsp;
-  <a href="https://extensions.gnome.org/extension/11611/samsung-galaxy-buds-quick-settings-switcher/"><img src="https://img.shields.io/badge/GNOME_Extensions-v1.2.2_(Approved)-4A86CF?style=flat&logo=gnome&logoColor=white" alt="GNOME Extensions Store" /></a>&nbsp;
-  <a href="https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher"><img src="https://img.shields.io/badge/Case_Study-Interactive_GNOME_Demo-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study and Interactive GNOME Demo" /></a>&nbsp;
+  <a href="https://extensions.gnome.org/extension/11611/samsung-galaxy-buds-quick-settings-switcher/"><img src="https://img.shields.io/badge/GNOME%20Extensions-Approved-4A86CF?style=flat&logo=gnome&logoColor=white" alt="GNOME Extensions Store" /></a>&nbsp;
   <a href="https://github.com/pulkitmundra/galaxy-buds-ubuntu/releases"><img src="https://img.shields.io/github/v/release/pulkitmundra/galaxy-buds-ubuntu?color=38bdf8&label=Release" alt="Latest Release" /></a>&nbsp;
+  <a href="https://pulkitmundra.com/projects/galaxy-buds-ubuntu-switcher"><img src="https://img.shields.io/badge/Case_Study-Interactive_GNOME_Demo-10B981?style=flat&logo=vercel&logoColor=white" alt="Case Study and Interactive GNOME Demo" /></a>&nbsp;
+  <a href="https://pulkitmundra.com/engineering/galaxy-buds-bluez-le-audio-pipewire-ubuntu"><img src="https://img.shields.io/badge/Deep_Dive-BlueZ_LE_Audio_%26_PipeWire-0EA5E9?style=flat&logo=linux&logoColor=white" alt="BlueZ LE Audio and PipeWire Deep Dive" /></a>&nbsp;
   <a href="https://github.com/pulkitmundra"><img src="https://img.shields.io/badge/Author-%40pulkitmundra-181717?style=flat&logo=github" alt="Author" /></a>&nbsp;
   <a href="https://pulkitmundra.com"><img src="https://img.shields.io/badge/Portfolio-pulkitmundra.com-2563EB?style=flat&logo=vercel" alt="Portfolio" /></a>&nbsp;
   <a href="https://buymeacoffee.com/pulkitmundra"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>&nbsp;
@@ -131,7 +132,7 @@ sequenceDiagram
 ---
 
 <a id="quick-start"></a>
-## 🚀 Quick Start (Ubuntu 24.04+ / GNOME 45 - 48)
+## 🚀 Quick Start (Ubuntu 24.04+ / GNOME 45 - 50)
 
 ### Option 1: Install from Official GNOME Extensions Store (Recommended)
 
@@ -276,7 +277,7 @@ Both `buds` and `buds-switch` point to the same CLI executable:
 
 ```text
 galaxy-buds-ubuntu/
-├── extension.js                # Standalone GNOME Shell 45-48 extension entrypoint
+├── extension.js                # Standalone GNOME Shell 45-50 extension entrypoint
 ├── budsQuickToggle.js          # Quick Settings indicator, async BlueZ D-Bus, live battery %, A2DP/HFP & menu toggle
 ├── prefs.js                    # GTK4 / Libadwaita ExtensionPreferences window (Configuration & Android Setup)
 ├── metadata.json               # GNOME Extensions Store metadata (galaxy-buds-switcher@pulkitmundra.github.io)
@@ -304,7 +305,7 @@ galaxy-buds-ubuntu/
 ## ❓ Frequently Asked Questions (Samsung Galaxy Buds on Ubuntu & Linux)
 
 ### How do I get Multipoint Bluetooth switching for Samsung Galaxy Buds3 Pro, Buds2 Pro, or Buds FE on Ubuntu/Linux?
-Samsung Galaxy Buds only support "Seamless Earbud Connection" inside Samsung's proprietary One UI ecosystem, not standard Bluetooth Multipoint with Linux PCs. **Galaxy Buds Ubuntu Switcher** bridges that gap on GNOME 45-48 by connecting Classic Bluetooth (`BR/EDR`) audio profiles directly over BlueZ D-Bus and PipeWire to pull audio to Ubuntu in one click, paired with an optional Android MacroDroid HTTP webhook handoff that tells your phone to immediately reclaim the earbuds whenever you disconnect on Ubuntu.
+Samsung Galaxy Buds only support "Seamless Earbud Connection" inside Samsung's proprietary One UI ecosystem, not standard Bluetooth Multipoint with Linux PCs. **Galaxy Buds Ubuntu Switcher** bridges that gap on GNOME 45-50 by connecting Classic Bluetooth (`BR/EDR`) audio profiles directly over BlueZ D-Bus and PipeWire to pull audio to Ubuntu in one click, paired with an optional Android MacroDroid HTTP webhook handoff that tells your phone to immediately reclaim the earbuds whenever you disconnect on Ubuntu.
 
 ### How do I check Samsung Galaxy Buds battery percentage and switch between A2DP and HFP on Ubuntu?
 Once installed (from `extensions.gnome.org` or via `./install.sh`), the GNOME Quick Settings pill subscribes directly to BlueZ's `org.bluez.Battery1` D-Bus interface to display live earbuds battery percentage (`buds battery` / `buds-switch battery` on the CLI queries `org.bluez.Battery1` first with an automatic `UPower` fallback), and expands into a submenu to switch between **High-Fidelity Music (`A2DP Sink`)** and **Call + Microphone (`HFP/HSP`)** in a single click or via `buds profile a2dp|hfp`.

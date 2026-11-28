@@ -7,6 +7,11 @@ export default class BudsQuickToggleExtension extends Extension {
     }
 
     disable() {
+        // This extension uses the 'unlock-dialog' session mode so the
+        // systemd-logind handle-lid-switch pre-sleep inhibitor and BlueZ /
+        // MacroDroid lid-close handoff keep working while the screen is
+        // idle-locked. Zero keyboard signals are connected, and
+        // Main.sessionMode.allowSettings hides preferences on the lock screen.
         this._indicator.destroy();
         this._indicator = null;
     }
